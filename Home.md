@@ -2,7 +2,7 @@
 Welcome to the OpenSim Register wiki!
 <h2>Demo</h2>
 
-![OpenSim Login Screen v0.2](https://github.com/djphil/osregister/blob/master/img/screenshot_01.png?raw=true)
+![OpenSim Login Screen v0.2](https://github.com/djphil/osregister/blob/master/img/screenshots/screenshot_01.png?raw=true)
 
 <h2>Features</h2>
 * Create Avatar Account<br />
