@@ -24,6 +24,12 @@ OpenSimulator v0.9.x
 <h2>Install</h2>
 TODO ...
 
+How to create a avatar model for registration ?
+
+1) Create a new avatar account for the model
+2) Goto inworld and dress up the avatar model.
+3) In config.php add uuid, firstname and lastname
+
 <h2>License</h2>
 GNU/GPL General Public License v3.0
 
