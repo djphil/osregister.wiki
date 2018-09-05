@@ -26,9 +26,16 @@ TODO ...
 
 <h3>Create avatar model for registration</h3>
 
-1) Create a new avatar account for the model
-2) Goto inworld and dress up the avatar model
-3) In config.php add uuid, firstname and lastname
+How to create a avatar model for registration ?
+
+1) Create a new avatar account for the model (via console)
+2) Goto inworld and create a new folder in the inventory (Folder Name = Avatar Name)
+3) Create 4 mains parts + outfits and dress up the avatar model
+4) Goto config.php in section models and add uuid, firstname and lastname
+
+eg: "<MODEL_UUID>" => "<MODEL_NAME>"
+
+/!\ <MODEL_NAME> = Avatar Name = Folder Name /!\
 
 <h2>License</h2>
 GNU/GPL General Public License v3.0
